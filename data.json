@@ -1,0 +1,275 @@
+[
+  {
+    "image":"https://www.codewithharry.com/img/notes/js.webp",
+    "nome": "JavaScript",
+    "descricao": "O JS é a linguagem da web.",
+    "data_criacao": 1995,
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript",
+     "tags": ["linguagem de programação", "frontend", "backend", "web", "dinâmico"]
+  },
+  {
+    "image": "https://www.codewithharry.com/img/notes/python.webp",
+    "nome": "Python",
+    "descricao": "O Python é uma linguagem da ciência de dados e IA.",
+    "data_criacao": 1991,
+    "link": "https://docs.python.org/pt-br/3.14/",
+    "tags": ["linguagem de programação", "ciência de dados", "IA", "backend"]
+  },
+  {
+    "image": "https://www.codewithharry.com/img/notes/java.webp",
+    "nome": "Java",
+    "descricao": "Java é uma linguagem versátil, orientada a objetos, usada para aplicações web, mobile e desktop.",
+    "data_criacao": 1995,
+    "link": "https://docs.oracle.com/en/java/",
+    "tags": ["linguagem de programação", "jvm", "backend", "mobile"]
+  },
+  {
+    "image": "https://images.icon-icons.com/2415/PNG/512/csharp_plain_logo_icon_146577.png",
+    "nome": "C#",
+    "descricao": "C# (C Sharp) é uma linguagem moderna da Microsoft, popular para desenvolvimento Windows e de jogos com Unity.",
+    "data_criacao": 2000,
+    "link": "https://docs.microsoft.com/pt-br/dotnet/csharp/",
+    "tags": ["linguagem de programação", "windows", "unity", "backend"]
+  },
+  {
+    "image": "https://www.codewithharry.com/img/notes/cpp.webp",
+    "nome": "C++",
+    "descricao": "C++ é uma linguagem poderosa usada para software de sistema, jogos e aplicações de alta performance.",
+    "data_criacao": 1985,
+    "link": "https://isocpp.org/get-started",
+    "tags": ["linguagem de programação", "sistemas", "jogos", "performance"]
+  },
+  {
+    "image": "https://www.codewithharry.com/img/notes/php.webp",
+    "nome": "PHP",
+    "descricao": "PHP é uma linguagem de script do lado do servidor amplamente utilizada para desenvolvimento web.",
+    "data_criacao": 1995,
+    "link": "https://www.php.net/manual/pt_BR/",
+    "tags": ["linguagem de programação", "web", "backend", "server-side"]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/919/919832.png",
+    "nome": "TypeScript",
+    "descricao": "TypeScript é um superset do JavaScript que adiciona tipagem estática opcional à linguagem.",
+    "data_criacao": 2012,
+    "link": "https://www.typescriptlang.org/docs/",
+    "tags": ["linguagem de programação", "frontend", "javascript", "tipagem estática"]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/919/919842.png",
+    "nome": "Ruby",
+    "descricao": "Ruby é uma linguagem dinâmica e de código aberto com foco na simplicidade e produtividade.",
+    "data_criacao": 1995,
+    "link": "https://www.ruby-lang.org/pt/documentation/",
+    "tags": ["linguagem de programação", "web", "backend", "open source"]
+  },
+  {
+    "image": "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/go-programming-language-icon.png",
+    "nome": "Go",
+    "descricao": "Go (ou Golang) é uma linguagem compilada criada pelo Google, focada em simplicidade e concorrência.",
+    "data_criacao": 2009,
+    "link": "https://go.dev/doc/",
+    "tags": ["linguagem de programação", "concorrência", "backend", "google"]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/5930/5930824.png",
+    "nome": "Rust",
+    "descricao": "Linguagem de programação de sistemas que foca em velocidade, segurança de memória e concorrência. Usada para performance crítica.",
+    "data_criacao": 2010,
+    "link": "https://www.rust-lang.org/",
+    "tags": ["linguagem de programação", "sistemas", "performance", "backend"]
+  },
+  {
+    "image": "https://w7.pngwing.com/pngs/296/893/png-transparent-kotlin-hd-logo-thumbnail.png",
+    "nome": "Kotlin",
+    "descricao": "Linguagem de programação moderna, concisa e pragmática, compatível com Java Virtual Machine (JVM) e usada amplamente no desenvolvimento Android.",
+    "data_criacao": 2011,
+    "link": "https://kotlinlang.org/",
+    "tags": ["linguagem de programação", "android", "jvm", "backend"]
+  },
+  {
+    "image": "https://icon2.cleanpng.com/20180327/bqw/avdmksk0v.webp",
+    "nome": "Swift",
+    "descricao": "Linguagem de programação poderosa e intuitiva desenvolvida pela Apple para construir aplicativos para iOS, macOS, watchOS e tvOS.",
+    "data_criacao": 2014,
+    "link": "https://www.swift.org/",
+    "tags": ["linguagem de programação", "mobile", "apple", "ios"]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Dart-logo.png",
+    "nome": "Dart",
+    "descricao": "Linguagem otimizada para o cliente, desenvolvida pelo Google. É usada como base para o framework Flutter para desenvolvimento multiplataforma.",
+    "data_criacao": 2011,
+    "link": "https://dart.dev/",
+    "tags": ["linguagem de programação", "multiplataforma", "mobile", "frontend"]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/6132/6132220.png",
+    "nome": "Scala",
+    "descricao": "Linguagem que combina recursos de programação funcional e orientada a objetos, executada na JVM e usada em big data e sistemas distribuídos.",
+    "data_criacao": 2003,
+    "link": "https://www.scala-lang.org/",
+    "tags": ["linguagem de programação", "funcional", "jvm", "big data"]
+  },
+  {
+    "image": "https://e7.pngegg.com/pngimages/581/350/png-clipart-react-javascript-library-github-github-symmetry-web-application-thumbnail.png",
+    "nome": "React",
+    "descricao": "Biblioteca declarativa e eficiente para construir interfaces de usuário baseadas em componentes.",
+    "data_criacao": 2013,
+    "link": "https://reactjs.org/",
+    "tags": ["biblioteca", "frontend", "ui", "componentes"]
+  },
+  {
+    "image": "https://cdn.iconscout.com/icon/free/png-256/free-vue-dot-js-icon-svg-download-png-3030285.png?f=webp",
+    "nome": "Vue.js",
+    "descricao": "Framework progressivo para a construção de interfaces de usuário. Focado em ser incrementalmente adaptável.",
+    "data_criacao": 2014,
+    "link": "https://vuejs.org/",
+    "tags": ["framework", "frontend", "reatividade", "spa"]
+  },
+  {
+    "image": "https://icon2.cleanpng.com/20180502/fgw/avshxd3t1.webp",
+    "nome": "Angular",
+    "descricao": "Plataforma e framework completo para construir aplicações single-page (SPA) escaláveis e eficientes.",
+    "data_criacao": 2016,
+    "link": "https://angular.io/",
+    "tags": ["framework", "frontend", "spa", "google"]
+  },
+  {
+    "image": "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/svelte-icon.png",
+    "nome": "Svelte",
+    "descricao": "Compilador que pega o código declarativo e o transforma em código imperativo eficiente no momento da construção, sem virtual DOM.",
+    "data_criacao": 2016,
+    "link": "https://svelte.dev/",
+    "tags": ["framework", "compilador", "frontend", "otimização"]
+  },
+  {
+    "image": "https://iconape.com/wp-content/png_logo_vector/next-js.png",
+    "nome": "Next.js",
+    "descricao": "Framework React para produção que permite renderização do lado do servidor (SSR), geração estática (SSG) e API routes.",
+    "data_criacao": 2016,
+    "link": "https://nextjs.org/",
+    "tags": ["framework", "backend", "frontend", "fullstack", "ssr"]
+  },
+  {
+    "image": "https://www.vhv.rs/dpng/d/498-4989583_nestjs-logo-hd-png-download.png",
+    "nome": "NestJS",
+    "descricao": "Framework progressivo para a construção de aplicações backend escaláveis e eficientes, baseado em arquitetura modular e TypeScript.",
+    "data_criacao": 2017,
+    "link": "https://nestjs.com/",
+    "tags": ["framework", "backend", "servidor", "node"]
+  },
+  {
+    "image": "https://cdn.worldvectorlogo.com/logos/spring-boot-1.svg",
+    "nome": "Spring Boot",
+    "descricao": "Framework que simplifica a criação de aplicações Java stand-alone e baseadas em microserviços, com configuração mínima.",
+    "data_criacao": 2014,
+    "link": "https://spring.io/projects/spring-boot",
+    "tags": ["framework", "backend", "jvm", "microserviços"]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/919/919853.png",
+    "nome": "Docker",
+    "descricao": "Plataforma que facilita a criação, implantação e execução de aplicações usando contêineres leves e portáteis.",
+    "data_criacao": 2013,
+    "link": "https://www.docker.com/",
+    "tags": ["ferramenta", "devops", "containerização", "virtualização"]
+  },
+  {
+    "image": "https://e7.pngegg.com/pngimages/938/554/png-clipart-white-and-blue-ship-wheel-illustration-kubernetes-logo-icons-logos-emojis-tech-companies.png",
+    "nome": "Kubernetes",
+    "descricao": "Sistema de código aberto para automatizar a implantação, o dimensionamento e o gerenciamento de aplicações em contêineres (orquestração).",
+    "data_criacao": 2014,
+    "link": "https://kubernetes.io/",
+    "tags": ["ferramenta", "orquestração", "devops", "nuvem"]
+  },
+  {
+    "image": "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/terraform-software-icon.png",
+    "nome": "Terraform",
+    "descricao": "Ferramenta de infraestrutura como código (IaC) que permite provisionar e gerenciar recursos de nuvem de forma declarativa.",
+    "data_criacao": 2014,
+    "link": "https://www.terraform.io/",
+    "tags": ["iac", "devops", "nuvem", "automatização"]
+  },
+  {
+    "image": "https://images.icon-icons.com/2415/PNG/512/postgresql_plain_wordmark_logo_icon_146390.png",
+    "nome": "PostgreSQL",
+    "descricao": "Sistema de gerenciamento de banco de dados objeto-relacional de código aberto, conhecido por sua robustez e conformidade com padrões SQL.",
+    "data_criacao": 1996,
+    "link": "https://www.postgresql.org/",
+    "tags": ["banco de dados", "relacional", "sql", "opensource"]
+  },
+  {
+    "image": "https://e7.pngegg.com/pngimages/63/19/png-clipart-mongodb-database-nosql-postgresql-mongo-text-logo-thumbnail.png",
+    "nome": "MongoDB",
+    "descricao": "Banco de dados NoSQL baseado em documentos, oferecendo alta disponibilidade, escalabilidade horizontal e flexibilidade de esquema.",
+    "data_criacao": 2009,
+    "link": "https://www.mongodb.com/",
+    "tags": ["banco de dados", "nosql", "documentos", "escalabilidade"]
+  },
+  {
+    "image": "https://e7.pngegg.com/pngimages/66/424/png-clipart-square-red-and-white-shape-sorter-board-redis-logo-icons-logos-emojis-tech-companies.png",
+    "nome": "Redis",
+    "descricao": "Estrutura de dados em memória, usada como cache, banco de dados e intermediário de mensagens. Extremamente rápido.",
+    "data_criacao": 2009,
+    "link": "https://redis.io/",
+    "tags": ["banco de dados", "cache", "nosql", "in-memory"]
+  },
+  {
+    "image": "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/apache-kafka-icon.png",
+    "nome": "Kafka",
+    "descricao": "Plataforma de streaming de eventos distribuída de alto desempenho, usada para construir pipelines de dados em tempo real.",
+    "data_criacao": 2011,
+    "link": "https://kafka.apache.org/",
+    "tags": ["streaming", "big data", "mensageria", "infraestrutura"]
+  },
+  {
+    "image": "https://images.icon-icons.com/2699/PNG/512/tensorflow_logo_icon_168671.png",
+    "nome": "TensorFlow",
+    "descricao": "Biblioteca de código aberto para aprendizado de máquina e inteligência artificial, desenvolvida pelo Google.",
+    "data_criacao": 2015,
+    "link": "https://www.tensorflow.org/",
+    "tags": ["machine learning", "inteligência artificial", "biblioteca", "data science"]
+  },
+  {
+    "image": "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/pytorch-icon.png",
+    "nome": "PyTorch",
+    "descricao": "Framework de aprendizado de máquina otimizado para Deep Learning, conhecido por sua natureza dinâmica e facilidade de uso.",
+    "data_criacao": 2016,
+    "link": "https://pytorch.org/",
+    "tags": ["machine learning", "deep learning", "biblioteca", "ia"]
+  },
+  {
+    "image": "https://img.icons8.com/ios_filled/512/228BE6/solidity.png",
+    "nome": "Solidity",
+    "descricao": "Linguagem de programação orientada a contratos para escrever contratos inteligentes que são executados na Ethereum Virtual Machine (EVM).",
+    "data_criacao": 2014,
+    "link": "https://soliditylang.org/",
+    "tags": ["linguagem de programação", "blockchain", "web3", "smart contracts"]
+  },
+  {
+    "image": "https://logo.svgcdn.com/devicon/elixir-original.png",
+    "nome": "Elixir",
+    "descricao": "Linguagem de programação funcional, dinâmica e concorrente, que roda na Erlang Virtual Machine (BEAM). Usada para sistemas tolerantes a falhas.",
+    "data_criacao": 2011,
+    "link": "https://elixir-lang.org/",
+    "tags": ["linguagem de programação", "funcional", "concorrência", "backend"]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMRPfxObKHCUDeTPVvwa4PruNEa2ToqxPHaw&s",
+    "nome": "GraphQL",
+    "descricao": "Linguagem de consulta de dados para APIs desenvolvida pelo Facebook, que permite aos clientes solicitar exatamente os dados de que precisam.",
+    "data_criacao": 2015,
+    "link": "https://graphql.org/",
+    "tags": ["protocolo", "api", "servidor", "consulta de dados"]
+  },
+  {
+    "image": "https://images.icon-icons.com/2407/PNG/512/aws_icon_146074.png",
+    "nome": "AWS",
+    "descricao": "Plataforma de computação em nuvem mais abrangente e amplamente adotada do mundo, oferecendo mais de 200 serviços completos.",
+    "data_criacao": 2006,
+    "link": "https://aws.amazon.com/",
+    "tags": ["nuvem", "infraestrutura", "serviços", "cloud computing", "devops"]
+  
+  }
+]
